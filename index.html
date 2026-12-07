@@ -61,7 +61,7 @@
     display:flex; align-items:center; justify-content:space-between;
     height:64px;
   }
-  .nav-name{font-family:var(--display); font-weight:900; font-size:16px; letter-spacing:.01em;}
+  .nav-name{font-family:var(--display); font-weight:900; font-size:16px; letter-spacing:.01em; max-width: 30%;}
   .nav-links{display:flex; align-items:center; gap:22px; font-family:var(--mono); font-size:13px;}
   .nav-links a{text-decoration:none; color:var(--ink-soft); transition:color .15s;}
   .nav-links a:hover{color:var(--blue);}
@@ -265,7 +265,9 @@
 
 <header>
   <div class="wrap nav">
-    <div class="nav-name">Pilli Sudheer Kumar - Senior UI Developer & Design Systems Specialist</div>
+    <div class="nav-name">
+      <h1>Pilli Sudheer Kumar</h1><p>- Senior UI Developer & Design Systems Specialist</p>
+    </div>
     <div class="nav-links">
       <a href="#work">Work</a>
       <a href="#experience">Experience</a>
