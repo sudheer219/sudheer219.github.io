@@ -45,7 +45,8 @@
     letter-spacing:.14em;
     text-transform:uppercase;
     color:var(--blue);
-    display:flex; align-items:center; gap:8px;
+    display:flex; gap: 40px;
+    flex-direction: column;
   }
   .eyebrow::before{content:''; width:14px; height:1px; background:var(--blue); display:inline-block;}
 
@@ -139,7 +140,7 @@
   .section-head{margin-bottom:42px; max-width:640px;}
   .section-head h2{
     font-family:var(--display); font-weight:900; font-size:clamp(26px,3.4vw,36px);
-    margin-top:10px; letter-spacing:-.01em;
+    margin-top:10px; letter-spacing:-.01em; color: #fff;
   }
   .section-head p{color:var(--ink-soft); margin-top:12px; font-size:15.5px;}
 
@@ -346,36 +347,6 @@
         <span class="tag">CSS Variables &amp; Tokens</span>
         <span class="tag">Reusable Components</span>
         <span class="tag">WCAG Accessibility</span>
-      </div>
-    </div>
-
-    <div class="case" style="margin-top:24px;">
-      <div class="case-top">
-        <h3>Legacy UI modernization — 8 applications, Angular 8 → 17/21</h3>
-        <div class="case-meta">3-person team<br>≈ 7–8 months total</div>
-      </div>
-      <div class="case-body">
-        <div class="case-field">
-          <span class="eyebrow">Situation</span>
-          <p>8 retail and supply-chain applications running on Angular 8 needed modernization to keep pace with UI tooling, security, and performance standards.</p>
-        </div>
-        <div class="case-field">
-          <span class="eyebrow">Challenge</span>
-          <p>Third-party UI packages hadn't kept pace with Angular's release cycle — creating styling mismatches and deprecated component APIs across all 8 apps.</p>
-        </div>
-        <div class="case-field">
-          <span class="eyebrow">Action</span>
-          <p>Executed a two-phase UI migration (Angular 8 → 17 → 21), evaluating compatible UI libraries, refactoring component templates, and validating cross-browser UI flows after each jump.</p>
-        </div>
-        <div class="case-field">
-          <span class="eyebrow">Result</span>
-          <p>All 8 applications modernized with zero production regressions and consistent UI rendering.</p>
-        </div>
-      </div>
-      <div class="case-tags">
-        <span class="tag">Angular 8 → 21</span>
-        <span class="tag">8 Applications</span>
-        <span class="tag">UI Library Migration</span>
       </div>
     </div>
 
