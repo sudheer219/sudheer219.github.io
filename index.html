@@ -6,6 +6,9 @@
 <title>Pilli Sudheer Kumar - Senior UI Developer & Design Systems Specialist</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://googleapis.com">
+<link rel="preconnect" href="https://gstatic.com" crossorigin>
+<link href="https://googleapis.com" rel="stylesheet">
 <style>
   :root{
     --paper:#FAFAF7;
@@ -22,6 +25,9 @@
     --display: 'Archivo', sans-serif;
     --mono: 'IBM Plex Mono', monospace;
     --body: 'IBM Plex Sans', sans-serif;
+     --logo-text-primary: #2b2b2b;
+    --logo-text-emphasis: #111111;
+    --logo-accent-dot: #d96b52;
   }
   *{box-sizing:border-box; margin:0; padding:0;}
   html{scroll-behavior:smooth;}
@@ -258,6 +264,51 @@
     position:absolute; top:24px; right:28px; color:#fff; background:none; border:none;
     font-family:var(--mono); font-size:14px; cursor:pointer; display:flex; align-items:center; gap:6px;
   }
+  .psk-logo {
+    display: inline-flex;
+    align-items: baseline;
+    text-decoration: none;
+    line-height: 1;
+    user-select: none;
+    transition: opacity 0.2s ease;
+  }
+
+  .psk-logo:hover {
+    opacity: 0.85;
+  }
+
+  .psk-logo__sans {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 400;
+    font-size: 1.35rem;
+    letter-spacing: -0.025em;
+    color: var(--logo-text-primary);
+  }
+
+  .psk-logo__serif {
+    font-family: 'Instrument Serif', Georgia, serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1.65rem; /* Scaled +22% to optically match Plus Jakarta Sans x-height */
+    letter-spacing: -0.01em;
+    color: var(--logo-text-emphasis);
+    margin-left: 0.35rem;
+  }
+
+  .psk-logo__dot {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 700;
+    font-size: 1.55rem;
+    color: var(--logo-accent-dot);
+    margin-left: 0.08rem;
+  }
+
+  /* Responsive scaling for mobile screens */
+  @media (max-width: 480px) {
+    .psk-logo__sans { font-size: 1.125rem; }
+    .psk-logo__serif { font-size: 1.375rem; }
+    .psk-logo__dot { font-size: 1.3rem; }
+  }
 </style>
 </head>
 <body>
@@ -267,7 +318,11 @@
 <header>
   <div class="wrap nav">
     <div class="nav-name_1">
-      <h3>Pilli Sudheer Kumar</h3><p>- Senior UI Developer & Design Systems Specialist</p>
+      <a href="#" class="psk-logo" aria-label="Pilli Sudheer Kumar — Home">
+        <span class="psk-logo__sans">Pilli Sudheer</span>
+        <span class="psk-logo__serif">Kumar</span><span class="psk-logo__dot" aria-hidden="true">.</span>
+      </a>
+      <p>- Senior UI Developer & Design Systems Specialist</p>
     </div>
     <div class="nav-links">
       <a href="#work">Work</a>
